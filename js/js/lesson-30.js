@@ -32,10 +32,10 @@ const PASSWORD = "123456";
 console.log(displayTask(1));
 
 function calculateFinalPrice(basePrice, discount, taxRate) {
-	let priceDiscount = basePrice - discount;
-	let priceTaxRate = priceDiscount * taxRate;
-	let totalPrice = priceDiscount + priceTaxRate;
-	return totalPrice;
+	const priceDiscount = basePrice * (discount / 100);
+	const priceAfter = basePrice - priceDiscount;
+	const tax = priceAfter * taxRate;
+	return priceAfter + tax;
 }
 
 console.log(calculateFinalPrice(100, 10, 0.2));
@@ -81,21 +81,35 @@ console.log(getTimeOfDay(12));
 console.log(displayTask(4));
 
 function findFirstEven(start, end) {
-	if (start < end) {
-		for (let i = start; i <= end; i++) {
-			if (i % 2 === 0) {
-				return i;
-			}
-		}
-	} else if (start > end) {
-		for (let i = start; i >= end; i--) {
-			if (i % 2 === 0) {
-				return i;
-			}
-		}
-	} else return "Чётных чисел нет";
+	if (start > end) return "Некорректный диапазон";
+
+	const firstEven = start % 2 === 0 ? start : start + 1;
+
+	return firstEven <= end ? firstEven : "Четных чисел нет";
 }
 
 console.log(findFirstEven(5, 11));
 console.log(findFirstEven(12, 9));
 console.log(findFirstEven(7, 7));
+
+const findEven = (start, end) => {
+	if (start > end) return "Некорректный диапазон";
+
+	let number = "";
+
+	for (let i = start; i <= end; i++) {
+		if (i % 2 === 0) {
+			number += i + " ";
+		}
+	}
+
+	if (number) {
+		return number;
+	} else {
+		return "Четных чисел нет";
+	}
+};
+
+console.log(findEven(1, 5));
+console.log(findEven(5, 2));
+console.log(findEven(5, 5));
