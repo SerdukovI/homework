@@ -45,9 +45,9 @@ console.log(displayTask(2));
 
 const isEmpty = (object) => {
 	for (const key in object) {
-		return true;
+		return false;
 	}
-	return false;
+	return true;
 };
 
 console.log(isEmpty(person));
@@ -88,6 +88,14 @@ for (const key in newObject) {
 
 console.log(displayTask(4));
 
+const callAllMethods = (object) => {
+	for (const key in object) {
+		if (typeof object[key] === "function") {
+			object[key]();
+		}
+	}
+};
+
 const myObject = {
 	method1() {
 		return "Метод 1 вызван";
@@ -98,12 +106,4 @@ const myObject = {
 	property: "Это не метод",
 };
 
-const callAllMethods = (object) => {
-	for (const key in object) {
-		if (typeof object[key] == "function") {
-			console.log(object[key]());
-		} else return "Это не функция";
-	}
-};
-
-console.log(callAllMethods(myObject));
+callAllMethods(myObject);
