@@ -37,14 +37,12 @@ console.log(users);
 
 console.log(numberTask(2));
 
-let ageAvg = 0;
-
 function getUserAverageAge(array) {
 	let sumAge = 0;
 	for (let i = 0; i < array.length; i++) {
 		sumAge += array[i].age;
-		ageAvg = sumAge / array.length;
 	}
+	let ageAvg = sumAge / array.length;
 	return ageAvg;
 }
 
@@ -57,8 +55,7 @@ console.log(numberTask(3));
 const getAllAdmins = (array) => {
 	let admin = [];
 	for (let i = 0; i < array.length; i++) {
-		if (array[i].isAdmin === false) {
-		} else {
+		if (array[i].isAdmin) {
 			admin.push(array[i]);
 		}
 	}
@@ -74,7 +71,7 @@ const first = (arr, n) => {
 		if (n == 0) {
 			return (arr = []);
 		} else if (n == undefined) {
-			return arr[0];
+			return [arr[0]];
 		} else {
 			let array = [];
 			for (let j = 0; j < n; j++) {
