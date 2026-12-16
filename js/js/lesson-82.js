@@ -45,38 +45,56 @@ const deleteTodoById = (todos, todoId) => {
 };
 
 // При помощи метода querySelector получаем элементы .form, .input и .todos
-const from = document.querySelector(".form");
-const input = document.querySelector(".input");
-const todo = document.querySelector(".todos");
+const fromElement = document.querySelector(".form");
+const inputElement = document.querySelector(".input");
+const todosElement = document.querySelector(".todos");
 
 // Создаем функцию createTodoElement(text), которая будет создавать todo в виде разметки
-const createTodoElement = (text) => {
-	const li = document.createElement("li");
-	li.classList.add("todo");
-	const divLeft = document.createElement("div");
-	divLeft.classList.add("todo-text");
-	divLeft.textContent = `${text}`;
-	const divRight = document.createElement("div");
-	divRight.classList.add("todo-actions");
-	li.append(divLeft, divRight);
-	const buttonComplete = document.createElement("button");
-	buttonComplete.classList.add("button-complete");
-	buttonComplete.classList.add("button");
-	buttonComplete.textContent = "✔";
-	divRight.append(buttonComplete);
-	const buttonDelete = document.createElement("button");
-	buttonDelete.classList.add("button-delete");
-	buttonDelete.classList.add("button");
-	buttonDelete.textContent = "✖";
-	divRight.append(buttonDelete);
+const createTodoElement = (todo) => {
+	const todoElement = document.createElement("li");
+	todoElement.classList.add("todo");
+	todoElement.dataset.id = todo[todoKeys.id];
+	todoElement.innerHTML = `
+	<div class="todo-text">${todo[todoKeys.text]}</div>
+	<div class="todo-actions">
+		<button class="button-complete button">&#10004;</button>
+		<button class="button-delete button">&#10006;</button>
+	</div>`;
 
-	todo.append(li);
+	return todosElement.prepend(todoElement);
 };
 
 // Создаем функцию handleCreateTodo(todos, text), которая будет вызывать createTodo и createTodoElement
 
 const handleCreateTodo = (todos, text) => {
-	createTodo(todos, text);
-	createTodoElement(text);
+	const todo = createTodo(todos, text);
+	const todoElement = createTodoElement(todo);
 	return todos;
 };
+
+fromElement.addEventListener("submit", (event) => {
+	event.preventDefault();
+
+	const text = inputElement.value.trim();
+	if (!text) return;
+
+	handleCreateTodo(todos, text);
+	inputElement.value = "";
+});
+
+todosElement.addEventListener("click", ({ target }) => {
+	const todo = target.closest(".todo");
+	if (!todo) return;
+
+	const todoId = Number(todo.dataset.id);
+
+	if (target.matches(".button-complete")) {
+		completeTodoById(todos, todoId);
+		todo.classList.toggle("completed");
+	}
+
+	if (target.matches(".button-delete")) {
+		deleteTodoById(todos, todoId);
+		todo.remove();
+	}
+});
