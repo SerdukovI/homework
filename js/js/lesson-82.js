@@ -1,12 +1,18 @@
-"use strict";
-
 const todoKeys = {
 	id: "id",
 	text: "text",
 	is_completed: "is_completed",
 };
 
-const todos = [];
+const getTodosFromLocalStorage = () => {
+	return JSON.parse(localStorage.getItem("todos"));
+};
+
+const setTodosToLocalStorage = (todos) => {
+	localStorage.setItem("todos", JSON.stringify(todos));
+};
+
+const todos = getTodosFromLocalStorage() || [];
 
 const errTodoNotFound = (todoId) => `Todo with id ${todoId} not found`;
 
@@ -64,13 +70,29 @@ const createTodoElement = (todo) => {
 	return todosElement.prepend(todoElement);
 };
 
+const renderTodos = (todos, container) => {
+	container.innerHTML = "";
+	todos.forEach((todo) => {
+		const todoElement = createTodoElement(todo);
+		if (todo[todoKeys.is_completed]) {
+			todoElement.classList.add("completed");
+		}
+		container.prepend(todoElement);
+	});
+};
+
 // Создаем функцию handleCreateTodo(todos, text), которая будет вызывать createTodo и createTodoElement
 
 const handleCreateTodo = (todos, text) => {
 	const todo = createTodo(todos, text);
 	const todoElement = createTodoElement(todo);
+	setTodosToLocalStorage(todos);
 	return todos;
 };
+
+document.addEventListener("DOMContentLoaded", () => {
+	renderTodos(todos, todosElement);
+});
 
 fromElement.addEventListener("submit", (event) => {
 	event.preventDefault();
@@ -90,11 +112,13 @@ todosElement.addEventListener("click", ({ target }) => {
 
 	if (target.matches(".button-complete")) {
 		completeTodoById(todos, todoId);
+		setTodosToLocalStorage(todos);
 		todo.classList.toggle("completed");
 	}
 
 	if (target.matches(".button-delete")) {
 		deleteTodoById(todos, todoId);
+		setTodosToLocalStorage(todos);
 		todo.remove();
 	}
 });
