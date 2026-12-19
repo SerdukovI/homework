@@ -48,6 +48,10 @@
 	}
 }
 
+.menu__item-svg--active {
+	transform: rotate(180deg);
+}
+
 .menu__item-block {
 	display: inline-flex;
 	align-items: center;

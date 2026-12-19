@@ -1,5 +1,6 @@
 import BurgerMenu from "./burger.js";
 import { bannerSlider } from "./banner-slider.js";
+import { activeSolutions } from "./menu-pop-up.js";
 
 try {
 	new BurgerMenu({
@@ -18,6 +19,7 @@ try {
 		MAIN: "main",
 	});
 	bannerSlider();
+	activeSolutions();
 } catch (error) {
 	console.error(error);
 }

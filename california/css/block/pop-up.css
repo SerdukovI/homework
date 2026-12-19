@@ -1,0 +1,20 @@
+.pop-up-none {
+	display: none;
+}
+
+.pop-up {
+	position: absolute;
+	z-index: var(--layer-3);
+	left: 40.5%;
+	top: 85%;
+	max-width: 300px;
+	max-height: 350px;
+}
+
+.pop-up__solutions {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: end;
+	gap: 10px;
+}

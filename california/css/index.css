@@ -7,6 +7,7 @@
 /* block */
 @import "./block/header.css";
 @import "./block/menu.css";
+@import "./block/pop-up.css";
 @import "./block/burger.css";
 @import "./block/hero.css";
 @import "./block/banner.css";

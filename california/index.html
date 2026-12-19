@@ -12,7 +12,7 @@
 			src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
 			defer
 		></script>
-		<script src="./js/index.js" type="module"></script>
+		<script src="./js/main.js" type="module"></script>
 		<link rel="shortcut icon" href="./images/favicon.png" type="image/png" />
 		<title>Mobile phones and gadgets</title>
 	</head>
@@ -34,8 +34,15 @@
 							<a href="#all_products" class="menu__link">all products</a>
 						</li>
 						<li class="menu__item header__menu-container">
-							<span class="menu__link menu__item-block">solutions</span>
-							<svg width="12" height="8" stroke="currentColor">
+							<button class="menu__link menu__item-block menu__btn">
+								solutions
+							</button>
+							<svg
+								class="menu__item-svg"
+								width="12"
+								height="8"
+								stroke="currentColor"
+							>
 								<use href="./icon/sprite.svg#arrow-down"></use>
 							</svg>
 						</li>
@@ -47,6 +54,28 @@
 						</li>
 					</ul>
 				</nav>
+				<div class="pop-up pop-up-none">
+					<ul class="pop-up__solutions">
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> For Work / Business</a>
+						</li>
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> For Study</a>
+						</li>
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> For Creators / Design</a>
+						</li>
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> Gaming & Entertainment</a>
+						</li>
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> Smart Home</a>
+						</li>
+						<li class="pop-up__solutions-item" lang="en">
+							<a href="#" class="menu__link"> Travel / Digital Nomad</a>
+						</li>
+					</ul>
+				</div>
 				<div class="header__actions">
 					<button
 						class="header__actions-button"
