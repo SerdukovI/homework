@@ -1,6 +1,8 @@
 import BurgerMenu from "./burger.js";
 import { bannerSlider } from "./banner-slider.js";
-import { activeSolutions } from "./menu-pop-up.js";
+import { activeSolutions } from "./header/menu-pop-up.js";
+import { enterWordsIntoSearch } from "./looking-for/search-keyword.js";
+import { appearanceOfMenu } from "./header/menu-search.js";
 
 try {
 	new BurgerMenu({
@@ -20,6 +22,8 @@ try {
 	});
 	bannerSlider();
 	activeSolutions();
+	enterWordsIntoSearch();
+	appearanceOfMenu();
 } catch (error) {
 	console.error(error);
 }

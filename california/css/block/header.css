@@ -100,3 +100,14 @@
 		stroke: var(--hover-color);
 	}
 }
+
+.header__actions-input--invisible {
+	display: none;
+}
+
+.header__actions-input {
+	border-radius: 100px;
+	border: 1px solid var(--search-input-color);
+	padding: 8px 8px 8px 100px;
+	background-color: var(--search-bg-color);
+}
