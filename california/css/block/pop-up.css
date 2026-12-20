@@ -5,10 +5,17 @@
 .pop-up {
 	position: absolute;
 	z-index: var(--layer-3);
-	left: 40.5%;
+	left: 39.2%;
 	top: 85%;
 	max-width: 300px;
 	max-height: 350px;
+	border-radius: 10px;
+	background-color: var(--bg-color);
+	box-shadow: var(--shadow-glow);
+}
+
+.pop-up--shift {
+	left: 31%;
 }
 
 .pop-up__solutions {
@@ -16,5 +23,14 @@
 	flex-direction: column;
 	justify-content: center;
 	align-items: end;
-	gap: 10px;
+	gap: 15px;
+	padding-inline: 15px;
+}
+
+.pop-up__solutions:first-child {
+	padding-top: 10px;
+}
+
+.pop-up__solutions:last-child {
+	padding-bottom: 10px;
 }

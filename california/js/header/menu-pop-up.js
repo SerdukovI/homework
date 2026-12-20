@@ -1,5 +1,5 @@
 const menuBtn = document.querySelector(".menu__btn");
-const popUp = document.querySelector(".pop-up");
+export const popUp = document.querySelector(".pop-up");
 const menuItemSvg = document.querySelector(".menu__item-svg");
 
 export const activeSolutions = () => {
