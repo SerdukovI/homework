@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="../css/index.css" />
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+		/>
+		<script
+			src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"
+			defer
+		></script>
+		<script src="../js/main.js" type="module"></script>
+		<link rel="shortcut icon" href="../images/favicon.png" type="image/png" />
+		<title>Best selling collection</title>
+	</head>
+	<body class="page__body">
+		<header class="header">
+			<div class="header__container">
+				<a href="../index.html" class="logo header__logo-link">
+					<svg width="170" height="21" stroke="currentColor">
+						<use class="header__logo" href="../icon/sprite.svg#logo"></use>
+					</svg>
+				</a>
+				<nav
+					class="menu header__menu"
+					id="header__menu"
+					aria-label="Главное меню"
+				>
+					<ul class="menu__list">
+						<li class="menu__item">
+							<a href="#all_products" class="menu__link">all products</a>
+						</li>
+						<li class="menu__item header__menu-container">
+							<div class="header__menu-inner-container">
+								<button class="menu__link menu__item-block menu__btn">
+									solutions
+								</button>
+								<svg
+									class="menu__item-svg"
+									width="12"
+									height="8"
+									stroke="currentColor"
+								>
+									<use href="../icon/sprite.svg#arrow-down"></use>
+								</svg>
+							</div>
+							<div class="pop-up pop-up--invisible">
+								<ul class="pop-up__solutions">
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> For Work / Business</a>
+									</li>
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> For Study</a>
+									</li>
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> For Creators / Design</a>
+									</li>
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> Gaming & Entertainment</a>
+									</li>
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> Smart Home</a>
+									</li>
+									<li class="pop-up__solutions-item" lang="en">
+										<a href="#" class="menu__link"> Travel / Digital Nomad</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li class="menu__item">
+							<a href="#about" class="menu__link">about</a>
+						</li>
+						<li class="menu__item">
+							<a href="#support" class="menu__link">support</a>
+						</li>
+					</ul>
+				</nav>
+				<div class="header__actions">
+					<button
+						class="header__actions-button"
+						aria-label="Поиск"
+						title="Поиск"
+					>
+						<svg width="24" height="24">
+							<use
+								class="header__actions-icon"
+								href="../icon/sprite.svg#search"
+							></use>
+						</svg>
+					</button>
+					<form class="header__actions-search header__actions-input--invisible">
+						<label>
+							<input
+								class="header__actions-input"
+								id="menu-search"
+								name="menu-search"
+								aria-label="Поиск"
+								placeholder="Search keyword"
+							/>
+						</label>
+					</form>
+					<button
+						class="header__actions-button"
+						aria-label="Корзина"
+						title="Корзина"
+					>
+						<svg width="40" height="24">
+							<use
+								class="header__actions-icon"
+								href="../icon/sprite.svg#card"
+							></use>
+						</svg>
+					</button>
+					<button
+						class="header__actions-button header__burger burger"
+						aria-label="Открыть меню"
+						aria-expanded="false"
+						aria-controls="header__menu"
+					>
+						<svg width="40" height="24">
+							<use
+								class="burger__icon-menu"
+								href="../icon/sprite.svg#menu-burger"
+							></use>
+							<use
+								class="burger__icon-cross"
+								href="../icon/sprite.svg#menu-cross"
+							></use>
+						</svg>
+					</button>
+				</div>
+			</div>
+		</header>
+		<main class="main">
+			<section class="section-collection container">
+				<header class="section-collection__header">
+					<div class="section-collection__links">
+						<a href="../index.html" class="section-collection__link">Home /</a>
+						<a href="#collection" class="section-collection__link">
+							Collections /</a
+						>
+						<a href="#best-selling" class="section-collection__link">
+							Best selling</a
+						>
+					</div>
+					<h2 class="section-collection__title title-h2">
+						Your next favorite starts here.
+					</h2>
+					<p class="section-collection__text">
+						Explore our best-selling tech, from everyday essentials to your next
+						upgrade.
+					</p>
+				</header>
+				<div class="section-collection__content">
+					<div class="section-collection__elements-sort">
+						<button class="section-collection__button">All products</button>
+						<button class="section-collection__button">Laptops</button>
+						<button class="section-collection__button">Phones</button>
+						<button class="section-collection__button">Tablets</button>
+						<button class="section-collection__button">Watches</button>
+					</div>
+					<button
+						class="section-collection__button section-collection__button--sort"
+					>
+						Sort: Best selling ⌄
+					</button>
+				</div>
+				<section class="section-collection__products"></section>
+				<footer class="section-collections__footer">
+					<div class="section-collections__footer-content">
+						<div class="section-collections__footer-left">
+							<h3 class="section-collections__footer-title">
+								Still exploring?
+							</h3>
+							<p class="section-collections__footer-text">
+								Find the right tech for the way you live.
+							</p>
+						</div>
+						<div class="section-collections__footer-right">
+							<button
+								class="section-collection__button section-collection__button--explore"
+							>
+								Explore every product →
+							</button>
+						</div>
+					</div>
+				</footer>
+			</section>
+		</main>
+	</body>
+</html>

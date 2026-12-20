@@ -1,17 +1,18 @@
 .pop-up--invisible {
 	display: none;
 }
-
-.pop-up {
-	position: absolute;
-	z-index: var(--layer-3);
-	left: 39.2%;
-	top: 85%;
-	max-width: 300px;
-	max-height: 350px;
-	border-radius: 10px;
-	background-color: var(--bg-color);
-	box-shadow: var(--shadow-glow);
+@media (width >= 768px) {
+	.pop-up {
+		position: absolute;
+		z-index: var(--layer-3);
+		left: 39.2%;
+		top: 85%;
+		max-width: 300px;
+		max-height: 350px;
+		border-radius: 10px;
+		background-color: var(--bg-color);
+		box-shadow: var(--shadow-glow);
+	}
 }
 
 .pop-up--shift {
@@ -24,13 +25,20 @@
 	justify-content: center;
 	align-items: end;
 	gap: 15px;
-	padding-inline: 15px;
+}
+
+@media (width >= 768px) {
+	.pop-up__solutions {
+		padding-inline: 15px;
+	}
 }
 
 .pop-up__solutions:first-child {
 	padding-top: 10px;
 }
 
-.pop-up__solutions:last-child {
-	padding-bottom: 10px;
+@media (width >= 768px) {
+	.pop-up__solutions:last-child {
+		padding-bottom: 10px;
+	}
 }

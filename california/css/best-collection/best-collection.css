@@ -1,0 +1,125 @@
+.section-collection {
+	padding-top: 120px;
+}
+.section-collection__header {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+}
+
+.section-collection__links {
+	margin-top: 16px;
+	margin-bottom: 24px;
+	padding-left: 73px;
+	align-self: flex-start;
+}
+
+.section-collection__link {
+	font-family: var(--font-family-Inter);
+	font-weight: 400;
+	font-size: 13px;
+	line-height: 135%;
+	color: var(--best-collections-color-link);
+}
+
+.section-collection__title {
+	margin-bottom: 7px;
+}
+
+.section-collection__text {
+	font-family: var(--font-family-Inter);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 135%;
+	text-align: center;
+	color: var(--best-collections-color-link);
+	margin-bottom: 26px;
+}
+
+.section-collection__content {
+	display: flex;
+	justify-content: space-between;
+}
+
+.section-collection__elements-sort {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+}
+
+.section-collection__elements-sort:first-child {
+	padding-left: 73px;
+}
+
+.section-collection__button {
+	border: 1px solid var(--best-collections-border-color);
+	border-radius: 100px;
+	min-width: 136px;
+	padding-block: 11px;
+	font-family: var(--font-family-Inter);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 135%;
+	text-align: center;
+	color: var(--text-color);
+	transition:
+		background-color var(--transition-time),
+		color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+	.section-collection__button:hover {
+		background-color: var(--text-color);
+		color: var(--bg-color);
+	}
+}
+
+.section-collection__button--sort {
+	min-width: 244px;
+}
+
+.section-collection__button--explore {
+	min-width: 274px;
+	padding-inline: 12px;
+}
+
+.section-collections__footer {
+	margin-top: 22px;
+}
+
+.section-collections__footer-content {
+	display: flex;
+	justify-content: space-between;
+	border-top: 1px solid var(--best-collections-border-color);
+}
+
+.section-collections__footer-left {
+	display: flex;
+	flex-direction: column;
+
+	margin-top: 22px;
+	padding-left: 73px;
+}
+
+.section-collections__footer-title {
+	font-family: var(--font-family-Readex);
+	font-weight: 400;
+	font-size: 23px;
+	line-height: 135%;
+	color: var(--text-color);
+	text-align: start;
+}
+
+.section-collections__footer-text {
+	font-family: var(--font-family-Inter);
+	font-weight: 400;
+	font-size: 14px;
+	line-height: 135%;
+	color: var(--best-collections-color-link);
+	text-align: start;
+}
+
+.section-collections__footer-right {
+	margin-top: 24px;
+	display: flex;
+}

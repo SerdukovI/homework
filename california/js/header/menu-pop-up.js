@@ -6,5 +6,6 @@ export const activeSolutions = () => {
 	menuBtn.addEventListener("click", (event) => {
 		popUp.classList.toggle("pop-up--invisible");
 		menuItemSvg.classList.toggle("menu__item-svg--active");
+		event.stopPropagation();
 	});
 };

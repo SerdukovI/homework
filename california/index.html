@@ -19,7 +19,7 @@
 	<body class="page__body">
 		<header class="header">
 			<div class="header__container">
-				<a href="#" class="logo header__logo-link">
+				<a href="./index.html" class="logo header__logo-link">
 					<svg width="170" height="21" stroke="currentColor">
 						<use class="header__logo" href="./icon/sprite.svg#logo"></use>
 					</svg>
@@ -34,17 +34,19 @@
 							<a href="#all_products" class="menu__link">all products</a>
 						</li>
 						<li class="menu__item header__menu-container">
-							<button class="menu__link menu__item-block menu__btn">
-								solutions
-							</button>
-							<svg
-								class="menu__item-svg"
-								width="12"
-								height="8"
-								stroke="currentColor"
-							>
-								<use href="./icon/sprite.svg#arrow-down"></use>
-							</svg>
+							<div class="header__menu-inner-container">
+								<button class="menu__link menu__item-block menu__btn">
+									solutions
+								</button>
+								<svg
+									class="menu__item-svg"
+									width="12"
+									height="8"
+									stroke="currentColor"
+								>
+									<use href="./icon/sprite.svg#arrow-down"></use>
+								</svg>
+							</div>
 							<div class="pop-up pop-up--invisible">
 								<ul class="pop-up__solutions">
 									<li class="pop-up__solutions-item" lang="en">
@@ -167,9 +169,11 @@
 													elit. Scelerisque in est dui, aliquam, tempor.
 													Faucibus morbi turpis.
 												</p>
-												<button class="banner__slide-button" lang="en">
-													Explore
-												</button>
+												<a href="./pages/best-collection.html"
+													><button class="banner__slide-button" lang="en">
+														Explore
+													</button></a
+												>
 											</div>
 											<div class="banner__slide-inner-right">
 												<picture>
@@ -241,9 +245,11 @@
 													elit. Scelerisque in est dui, aliquam, tempor.
 													Faucibus morbi turpis.
 												</p>
-												<button class="banner__slide-button" lang="en">
-													Explore
-												</button>
+												<a href="./pages/best-collection.html"
+													><button class="banner__slide-button" lang="en">
+														Explore
+													</button></a
+												>
 											</div>
 											<div class="banner__slide-inner-right">
 												<picture>
@@ -395,7 +401,7 @@
 					</section>
 				</div>
 			</section>
-			<section class="bestsellers section">
+			<section class="bestsellers section" id="best-selling">
 				<div class="bestsellers__container">
 					<header class="bestsellers__header">
 						<h2 class="title-h2" lang="en">Save on our most selled items.</h2>
@@ -512,7 +518,7 @@
 					</div>
 				</div>
 			</section>
-			<section class="collections section">
+			<section class="collections section" id="collection">
 				<div class="container">
 					<header class="collections__header">
 						<h2 class="title-h2">See the best around here</h2>
@@ -526,9 +532,12 @@
 							<h3 class="collections__title-card text-style">
 								Latest and gratest
 							</h3>
-							<button class="collections__button-card text-style">
-								Explore
-							</button>
+							<a href="./pages/best-collection.html">
+								<button class="collections__button-card text-style">
+									Explore
+								</button>
+							</a>
+
 							<picture>
 								<source
 									srcset="./images/collections/watch-img.webp"
@@ -547,9 +556,11 @@
 						<article class="collections__article-card">
 							<p class="collections__content">Smart light bulb pack</p>
 							<h3 class="collections__title-card text-style">Best selling</h3>
-							<button class="collections__button-card text-style">
-								Explore
-							</button>
+							<a href="./pages/best-collection.html">
+								<button class="collections__button-card text-style">
+									Explore
+								</button>
+							</a>
 							<picture>
 								<source
 									srcset="./images/collections/gadget-img.webp"
@@ -568,9 +579,11 @@
 						<article class="collections__article-card">
 							<p class="collections__content">Smart light bulb pack</p>
 							<h3 class="collections__title-card text-style">Every product</h3>
-							<button class="collections__button-card text-style">
-								Explore
-							</button>
+							<a href="./pages/best-collection.html">
+								<button class="collections__button-card text-style">
+									Explore
+								</button>
+							</a>
 							<picture>
 								<source
 									srcset="./images/collections/phone-laptop-img.webp"

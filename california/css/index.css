@@ -21,3 +21,6 @@
 @import "./block/search-form.css";
 @import "./block/form-email.css";
 @import "./block/footer.css";
+
+/* best-collection */
+@import "./best-collection/best-collection.css";
