@@ -5,12 +5,20 @@
 	height: 100%;
 }
 
-.arcticle-card__image-wrapper {
+.article-card__image-wrapper {
 	display: flex;
 	justify-content: center;
 }
 
-.arcticle-card__img{
+.article-card__image-wrapper--bg {
+	background-color: var(--card-bg-color);
+	border-radius: 16px;
+	min-width: 247px;
+	min-height: 200px;
+	margin-bottom: 16px;
+}
+
+.article-card__img {
 	margin: 28px;
 }
 
@@ -42,6 +50,10 @@
 	text-align: start;
 }
 
+.article-card__text--bestsellers {
+	margin-bottom: 17px;
+}
+
 .article-card__price {
 	margin-top: 8px;
 	margin-bottom: 10px;
@@ -53,6 +65,10 @@
 	text-align: start;
 }
 
-.article-card__price--mt-accent{
+.article-card__price--mt-accent {
 	margin-top: 25px;
+}
+
+.article-card__price--bestsellers {
+	margin-bottom: 17px;
 }

@@ -98,7 +98,7 @@
 								id="menu-search"
 								name="menu-search"
 								aria-label="Поиск"
-								placeholder="Search keyword"
+								placeholder="Search"
 							/>
 						</label>
 					</form>
@@ -135,7 +135,7 @@
 			</div>
 		</header>
 		<main class="main">
-			<section class="section-collection container">
+			<section class="section section-collection container">
 				<header class="section-collection__header">
 					<div class="section-collection__links">
 						<a href="../index.html" class="section-collection__link">Home /</a>
@@ -156,39 +156,81 @@
 				</header>
 				<div class="section-collection__content">
 					<div class="section-collection__elements-sort">
-						<button class="section-collection__button">All products</button>
-						<button class="section-collection__button">Laptops</button>
-						<button class="section-collection__button">Phones</button>
-						<button class="section-collection__button">Tablets</button>
-						<button class="section-collection__button">Watches</button>
+						<button class="section-collection__button" data-category="all">
+							All products
+						</button>
+						<button class="section-collection__button" data-category="laptops">
+							Laptops
+						</button>
+						<button class="section-collection__button" data-category="phones">
+							Phones
+						</button>
+						<button class="section-collection__button" data-category="tablets">
+							Tablets
+						</button>
+						<button class="section-collection__button" data-category="watches">
+							Watches
+						</button>
 					</div>
+					<!-- <span class="section-collection__count">4 products</span> -->
 					<button
 						class="section-collection__button section-collection__button--sort"
 					>
 						Sort: Best selling ⌄
 					</button>
 				</div>
-				<section class="section-collection__products"></section>
-				<footer class="section-collections__footer">
-					<div class="section-collections__footer-content">
-						<div class="section-collections__footer-left">
-							<h3 class="section-collections__footer-title">
-								Still exploring?
-							</h3>
-							<p class="section-collections__footer-text">
-								Find the right tech for the way you live.
+				<section class="section-collection__products section__cards">
+					<!-- <article class="section__article-card">
+						<div
+							class="article-card__image-wrapper article-card__image-wrapper--bg"
+						>
+							<picture>
+								<source
+									srcset="../images/bestsellers/macbook-img.webp"
+									type="image/webp"
+								/>
+								<img
+									src="../images/bestsellers/macbook-img.png"
+									class="article-card__img"
+									alt="Ноутбук Масbook Pro 13"
+									width="247"
+									height="214"
+									loading="lazy"
+								/>
+							</picture>
+						</div>
+						<div class="article-card__content section__article-card-content">
+							<p class="section__description" lang="en">LAPTOP</p>
+							<h3 class="article-card__title">MacBook Pro 13</h3>
+							<p class="article-card__text article-card__text--bestsellers">
+								Power through your biggest ideas.
 							</p>
-						</div>
-						<div class="section-collections__footer-right">
-							<button
-								class="section-collection__button section-collection__button--explore"
+							<span
+								class="article-card__price article-card__price--mt-accent article-card__price--bestsellers"
+								>$ 1,200.00 USD</span
 							>
-								Explore every product →
-							</button>
 						</div>
-					</div>
-				</footer>
+						<button class="section__article-cards-button" lang="en">
+							View product
+						</button>
+					</article> -->
+				</section>
 			</section>
+			<footer class="footer footer-collection">
+				<div class="container footer__container">
+					<div class="footer__left">
+						<h3 class="footer__title">Still exploring?</h3>
+						<p class="footer__text">
+							Find the right tech for the way you live.
+						</p>
+					</div>
+					<div class="footer__right">
+						<button class="footer__button section-collection__button">
+							Explore every product →
+						</button>
+					</div>
+				</div>
+			</footer>
 		</main>
 	</body>
 </html>
