@@ -3,8 +3,6 @@ import { bannerSlider } from "./banner-slider.js";
 import { activeSolutions } from "./header/menu-pop-up.js";
 import { enterWordsIntoSearch } from "./looking-for/search-keyword.js";
 import { appearanceOfMenu } from "./header/menu-search.js";
-import { renderCard } from "./bestsellers/bestsellers-sort.js";
-import { productList } from "./bestsellers/products-list.js";
 
 try {
 	new BurgerMenu({
@@ -26,7 +24,6 @@ try {
 	activeSolutions();
 	enterWordsIntoSearch();
 	appearanceOfMenu();
-	renderCard(productList);
 } catch (error) {
 	console.error(error);
 }

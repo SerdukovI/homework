@@ -67,3 +67,5 @@ buttonSort.forEach((button) => {
 		}
 	});
 });
+
+renderCard(productList);
