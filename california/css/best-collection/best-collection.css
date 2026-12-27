@@ -175,11 +175,14 @@
 .footer__container {
 	display: flex;
 	min-height: 400px;
+	flex-direction: column;
 }
 
+
 @media (width > 768px) {
-	.footer__container {
+	.footer__container--collection {
 		justify-content: space-between;
+		flex-direction: row;
 	}
 }
 
