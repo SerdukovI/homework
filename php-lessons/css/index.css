@@ -1,0 +1,14 @@
+.div{
+    display: flex;
+    flex-direction: column;
+}
+
+span{
+    margin-bottom: 12px;
+}
+
+button { 
+    margin-bottom: 12px;
+    padding: 12px;
+    max-width: 150px;
+}
