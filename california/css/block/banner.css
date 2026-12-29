@@ -232,6 +232,7 @@
 	font-family: var(--font-family-Inter);
 	font-weight: 400;
 	font-size: 18px;
+	color: var(--text-color);
 	line-height: 120%;
 	text-transform: capitalize;
 	padding: 10px 53px;

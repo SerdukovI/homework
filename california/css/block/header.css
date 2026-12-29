@@ -115,8 +115,14 @@
 	}
 }
 
+.header__actions-search{
+	opacity: 1;
+	transition: opacity var(--transition-time);
+}
+
 .header__actions-input--invisible {
 	display: none;
+	opacity: 0;
 }
 
 .header__actions-input {
